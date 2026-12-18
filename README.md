@@ -20,7 +20,7 @@ Ich entwickle **NovaSpace**, damit du nach einer Pause leichter wieder in dein P
 
 **Erst denken, dann handeln.** Nova hilft Soul, die beiden Entwürfe zu vergleichen. Welcher Plan auf die Werkbank kommt, entscheidet Soul.
 
-[Die Geschichte von Nova und Soul lesen](https://novaspace.info/)
+[Die Geschichte von Nova und Soul lesen](https://novaspace.info/index.php/apps/novaspace_site/#ns-story)
 
 ---
 
